@@ -13,6 +13,9 @@ p {
     color: white;
     font-size: 20px;
     margin-top: 20px;
+   font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
 }
 
 .button-entre-contato {
@@ -85,6 +88,10 @@ bottom: 20px;
     align-items: center;
     gap: 30px;
     margin: 30px;
+    font-family: "Lato", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+    
 }
 
 .header a {
